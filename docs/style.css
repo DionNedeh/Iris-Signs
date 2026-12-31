@@ -1,0 +1,58 @@
+/* The colours, the letters and the graduated line are those of the game's own title screen. */
+@font-face { font-family: "Old Standard"; src: url(fonts/old-standard.woff2) format("woff2"); font-display: swap }
+@font-face { font-family: "B612"; src: url(fonts/b612.woff2) format("woff2"); font-display: swap }
+:root { --night: #050404; --bone: #ece2cb; --dim: #b9ad92; --amber: #f0ab49; --edge: max(1.4rem, calc(50vw - 35rem));
+  --title: "Old Standard", Georgia, "Times New Roman", serif; --plain: "B612", Verdana, system-ui, sans-serif; }
+* { box-sizing: border-box; min-width: 0 }
+html { background: var(--night); color: var(--bone); color-scheme: dark; font: 400 15px/1.7 var(--plain); -webkit-text-size-adjust: 100% }
+body, h1, h2, h3, p, dl, dd, ul { margin: 0; padding: 0 }
+h1, h2, h3 { font-family: var(--title); font-weight: 400 }
+h2 { font-size: 2.15rem; line-height: 1.15; margin-bottom: .8em; text-wrap: balance }
+h3 { font-size: 1.5rem; line-height: 1.2 }
+p { text-wrap: pretty } p + p { margin-top: .9em }
+img, video { display: block; width: 100%; height: auto }
+a { color: var(--amber); text-underline-offset: .25em }
+:focus-visible { outline: 2px solid var(--amber); outline-offset: 4px }
+
+/* The Sign in the sky stands between the two words, where the mark stands in the title of the game */
+.sky { position: relative; overflow: hidden }
+.sky::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5, 4, 4, 0) 62%, rgba(5, 4, 4, .5) 86%, #050404 100%), linear-gradient(90deg, rgba(5, 4, 4, .6) 0, rgba(5, 4, 4, .42) 24%, rgba(5, 4, 4, 0) 42%, rgba(5, 4, 4, 0) 58%, rgba(5, 4, 4, .4) 74%, rgba(5, 4, 4, .55) 100%) }
+h1 { position: absolute; z-index: 1; left: 0; right: 0; top: 42.6%; transform: translateY(-50%); display: grid; grid-template-columns: 1fr 1fr; gap: 24vw; font-size: 5.7vw; line-height: 1; letter-spacing: .4em; text-transform: uppercase; text-shadow: 0 0 .1em rgba(5, 4, 4, .6), 0 0 .5em rgba(5, 4, 4, .8) }
+h1 span { display: flex; align-items: center; gap: .55em }
+h1 span:first-child { justify-content: flex-end; margin-right: -.4em }
+h1 span::before, h1 span::after { content: ""; flex: 1; height: .16em; background: linear-gradient(rgba(236, 226, 203, .6), rgba(236, 226, 203, .6)) 0 50% / 100% 1px no-repeat, repeating-linear-gradient(90deg, rgba(236, 226, 203, .6) 0, rgba(236, 226, 203, .6) 1px, transparent 1px, transparent .1em) }
+h1 span:first-child::after, h1 span:last-child::before { content: none }
+
+.first { padding: 2.2rem var(--edge) 4rem; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 2rem 4rem; align-items: start }
+.maker { font: 400 1.05rem/1.4 var(--title); letter-spacing: .16em; color: var(--dim); margin-bottom: 1rem }
+.line { font: 400 1.6rem/1.45 var(--title) }
+.go { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.8rem; margin-bottom: 1.5rem }
+.play { background: var(--bone); color: #17110b; text-decoration: none; padding: .8em 1.9em .85em }
+.play:hover { background: #fffaf0 }
+.computer { display: none; color: var(--bone) }
+.soft, footer { color: var(--dim) }
+
+/* a line with a tick every half rem, like the edge of a rule */
+section, footer { padding: 4rem var(--edge); background-image: linear-gradient(rgba(236, 226, 203, .3), rgba(236, 226, 203, .3)), repeating-linear-gradient(90deg, rgba(236, 226, 203, .3) 0, rgba(236, 226, 203, .3) 1px, transparent 1px, transparent .5rem); background-size: calc(100% - 2 * var(--edge)) 1px, calc(100% - 2 * var(--edge)) .5rem; background-position: 50% 0; background-repeat: no-repeat }
+video { background: #000; aspect-ratio: 80 / 33 }
+video + p { margin-top: 1rem }
+.shift { padding: 0 0 4rem; background: none }
+.shift img { aspect-ratio: 1920 / 700; object-fit: cover }
+.shift h2 { margin: 2.6rem var(--edge) .8em }
+.shift div { padding: 0 var(--edge); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 4rem } .shift p + p { margin-top: 0 }
+.worlds ul { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.4rem 1.6rem }
+.worlds img { aspect-ratio: 16 / 9; object-fit: cover; margin-bottom: 1rem }
+.worlds li p { color: var(--dim); margin-top: .3em }
+.worlds > p { margin-top: 2.4rem }
+.pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem 4rem }
+dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: .35em 1.6em } dt { color: var(--dim) }
+footer { padding-top: 2.4rem; font-size: .9rem }
+
+@media (max-width: 60rem) { .worlds ul { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) } }
+@media (max-width: 44rem) {
+  h1 { top: auto; bottom: 1.4rem; transform: none; display: flex; justify-content: center; gap: .6em; font-size: 2.5rem; letter-spacing: .22em } h1 span { gap: 0; margin: 0 !important } h1 span::before, h1 span::after { content: none !important }
+  .sky::after { background: linear-gradient(180deg, rgba(5, 4, 4, 0) 52%, rgba(5, 4, 4, .72) 80%, #050404 100%) }
+  .first { padding-top: 1.2rem; padding-bottom: 3rem } .first, .shift div, .pair, .worlds ul { grid-template-columns: minmax(0, 1fr) } .shift p + p { margin-top: .9em }
+  .line { font-size: 1.35rem } h2 { font-size: 1.8rem } section, footer { padding-block: 3rem } .shift { padding-top: 0 } .shift img { aspect-ratio: 4 / 3 }
+}
+@media (pointer: coarse) { .play { display: none } .computer { display: block } }

@@ -1,0 +1,49 @@
+IRIS SIGNS
+Version {version}
+
+This game has lightning, bright flashes and strong moving light. If such light
+can make you ill, please do not play it. The first screen can soften the
+flashes, but it does not take away all of them.
+
+PLAY
+
+1. Extract the files to a folder you plan to keep.
+2. Open index.html in Chrome or Edge on a computer.
+
+That is all. The whole game is inside that one file. It never needs the
+internet. Headphones are worth it.
+
+CONTROLS
+
+Click the picture to capture the mouse.
+
+                   On foot                   In the ship
+Mouse              Look                      Steer
+W A S D            Walk                      Throttle, push sideways
+Shift              Run                       Boost
+Space              Jump, hold for the jets   Lift off, rise
+C                  Crouch                    Sink, hold to land
+E                  Use                       Roll, leave the seat
+Q                  Raise the gauge           Roll
+F                  Lamp
+X                                            Fly to the target, land
+M                  Chart                     Chart
+J                  Journal                   Journal
+Tab                What you were doing       What you were doing
+Esc                Pause                     Pause
+
+A gamepad works too. Every key but Esc can be changed under Settings.
+
+SAVES
+
+The game saves by itself in your browser. Moving or renaming the file, using a
+private window or clearing the browser's data can separate you from your save.
+To update, close the game and put the new index.html in the same folder.
+
+IF IT RUNS SLOWLY
+
+Choose a lower quality under Settings. The same page names the graphics card
+that draws the game. On a laptop with two, Windows can be told to give the
+browser the strong one: Settings, System, Display, Graphics.
+
+The licences of the parts made by others are in LICENSES.txt.
